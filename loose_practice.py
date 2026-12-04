@@ -5,6 +5,12 @@ print(sys.executable)    # Python interpreter path
 print(sys.__name__)      # Module name: 'sys'
 print(dir(sys))          # Names available in the module
 
+
+
+
+
+
+
 # help(sys._is_immortal)
 
 #what is is_immortal?
