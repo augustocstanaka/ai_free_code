@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated Polars exercise data (recreate with: uv run python polars/generate_data.py)
+polars/data/
